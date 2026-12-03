@@ -44,7 +44,6 @@
 - [cuda](https://github.com/qompassai/cuda) - Qompass AI on CUDA
 - [current](https://github.com/qompassai/current) - Qompass AI Current: Your self-hosted AI runner
 - [debian](https://github.com/qompassai/debian) - 
-- [demo-repository](https://github.com/qompassai/demo-repository) - A code repository designed to show the best GitHub has to offer.
 - [deno](https://github.com/qompassai/deno) - Qompass AI on the Deno runtime
 - [docs](https://github.com/qompassai/docs) - Qompass AI Documentation
 - [dotfiles](https://github.com/qompassai/dotfiles) - 
